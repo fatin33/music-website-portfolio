@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Jia Wei Lee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="name">JIA WEI LEE</span>
+      <span class="role">Arranger · Pianist · Music Educator</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">MENU</button>
+    <nav class="primary-nav">
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="resume.html">Résumé</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section style="padding-top: var(--space-5);">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h1 class="display" style="font-size: clamp(32px, 4.4vw, 46px);">Let's Connect</h1>
+    <p class="section-sub" style="margin-top: var(--space-1);">I'm always open to discussing new projects, collaborations, and opportunities.</p>
+
+    <div class="contact-grid" style="margin-top: var(--space-4);">
+      <!--
+        Replace the form action below with your own Formspree (or Web3Forms) endpoint.
+        Sign up free at https://formspree.io — no backend code needed.
+      -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <dl>
+          <dt>Email</dt>
+          <dd>jiaweilee@email.com</dd>
+          <dt>Location</dt>
+          <dd>Kuala Lumpur, Malaysia</dd>
+          <dt>Follow</dt>
+          <dd>Instagram: @jiaweimusic<br>TikTok: @jiaweimusic</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 Jia Wei Lee</span>
+    <a href="mailto:jiaweilee@email.com">jiaweilee@email.com</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
