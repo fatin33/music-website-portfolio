@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Jia Wei Lee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="name">JIA WEI LEE</span>
+      <span class="role">Arranger · Pianist · Music Educator</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">MENU</button>
+    <nav class="primary-nav">
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="resume.html">Résumé</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section style="padding-top: var(--space-5);">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h1 class="display" style="font-size: clamp(32px, 4.4vw, 46px);">Let's Connect</h1>
+    <p class="section-sub" style="margin-top: var(--space-1);">I'm always open to discussing new projects, collaborations, and opportunities.</p>
+
+    <div class="contact-grid" style="margin-top: var(--space-4);">
+      <!--
+        Replace the form action below with your own Formspree (or Web3Forms) endpoint.
+        Sign up free at https://formspree.io — no backend code needed.
+      -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-row-split">
+          <div class="form-field">
+            <label for="project-type">Project Type</label>
+            <select id="project-type" name="project_type" class="form-select">
+              <option value="">Select an option</option>
+              <option>Arranging</option>
+              <option>Session Musician</option>
+              <option>Music Direction</option>
+              <option>Teaching / Instruction</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="budget-range">Budget Range</label>
+            <select id="budget-range" name="budget_range" class="form-select">
+              <option value="">Select an option</option>
+              <option>Under RM500</option>
+              <option>RM500 – RM1,500</option>
+              <option>RM1,500 – RM3,000</option>
+              <option>RM3,000+</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="timeline">Timeline</label>
+          <select id="timeline" name="timeline" class="form-select">
+            <option value="">Select an option</option>
+            <option>Within 1 week</option>
+            <option>2–4 weeks</option>
+            <option>1–2 months</option>
+            <option>Flexible</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <div class="form-field">
+          <label>Attach Reference (Audio / Score / File)</label>
+          <div class="file-drop">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+            <span class="file-drop-text">Drag &amp; drop or browse files</span>
+          </div>
+          <input type="file" name="attachment" class="file-drop-input" style="display:none;">
+        </div>
+
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <dl>
+          <dt>Email</dt>
+          <dd>jiaweilee@email.com</dd>
+          <dt>Location</dt>
+          <dd>Kuala Lumpur, Malaysia</dd>
+        </dl>
+
+        <span class="sub-label">Follow Me</span>
+        <ul class="follow-list">
+          <li>
+            <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6"></circle></svg>
+            Instagram: @jiaweimusic
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            YouTube: Jia Wei Lee
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24"><path d="M9 12a3 3 0 1 0 3 3V4a4 4 0 0 0 4 4"></path></svg>
+            TikTok: @jiaweimusic
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle><path d="M10 9h4v2a4 4 0 0 1 8 0v10h-4v-9a2 2 0 0 0-4 0v9h-4z"></path></svg>
+            LinkedIn: Jia Wei Lee
+          </li>
+        </ul>
+
+        <div class="response-time">
+          <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 3"></path></svg>
+          <div>
+            <span class="rt-label">Response Time</span>
+            Usually within 24 hours
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 Jia Wei Lee</span>
+    <a href="mailto:jiaweilee@email.com">jiaweilee@email.com</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

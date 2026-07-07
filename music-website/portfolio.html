@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Jia Wei Lee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="name">JIA WEI LEE</span>
+      <span class="role">Arranger · Pianist · Music Educator</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu">MENU</button>
+    <nav class="primary-nav">
+      <a href="about.html">About</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="resume.html">Résumé</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section style="padding-top: var(--space-5);">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio</div>
+    <h1 class="display" style="font-size: clamp(32px, 4.4vw, 46px);">Portfolio / Works</h1>
+    <p class="section-sub" style="margin-top: var(--space-1);">A selection of recent work across arranging, composition, performance, and teaching. Instrumentation is listed in standard orchestration shorthand.</p>
+
+    <div class="tab-list" style="margin-top: var(--space-4);">
+      <button class="tab-btn active" data-filter="all">All</button>
+      <button class="tab-btn" data-filter="orchestra">Orchestra</button>
+      <button class="tab-btn" data-filter="choir">Choir</button>
+      <button class="tab-btn" data-filter="band">Band</button>
+      <button class="tab-btn" data-filter="jazz">Jazz</button>
+      <button class="tab-btn" data-filter="film">Film</button>
+      <button class="tab-btn" data-filter="worship">Worship</button>
+      <button class="tab-btn" data-filter="piano">Piano / Solo</button>
+    </div>
+
+    <div style="margin-top: var(--space-4);">
+
+      <div class="work-card v2" data-categories="orchestra">
+        <div class="wc-main">
+          <div class="work-card-top">
+            <h3>You Raise Me Up</h3>
+            <div class="tag-row">
+              <span class="tag">Orchestra</span>
+              <span class="tag">Strings</span>
+              <span class="tag level">Advanced</span>
+            </div>
+          </div>
+          <p class="context">Arranged for full orchestra and soloist for a charity concert.</p>
+          <div class="instrumentation">2.2.2.2 – 4.2.3.1 – Timp – Strings</div>
+          <div class="audio-player">
+            <button class="ap-btn" aria-label="Play/pause">
+              <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+              <svg class="icon-pause" viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18"></rect><rect x="14" y="3" width="5" height="18"></rect></svg>
+            </button>
+            <div class="ap-track"><div class="ap-fill"></div></div>
+            <span class="ap-time">3:45</span>
+            <audio preload="metadata"><source src="assets/audio/sample-1.mp3" type="audio/mpeg"></audio>
+          </div>
+        </div>
+        <div class="score-thumb">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          <span class="st-label">Score Preview</span>
+          <a href="#">View (PDF) →</a>
+        </div>
+      </div>
+
+      <div class="work-card v2" data-categories="choir worship">
+        <div class="wc-main">
+          <div class="work-card-top">
+            <h3>Tinggalah Bersamaku</h3>
+            <div class="tag-row">
+              <span class="tag">SATB Choir</span>
+              <span class="tag">Worship</span>
+              <span class="tag level">Intermediate</span>
+            </div>
+          </div>
+          <p class="context">Arranged for church choir.</p>
+          <div class="instrumentation">SATB + Piano</div>
+          <div class="audio-player">
+            <button class="ap-btn" aria-label="Play/pause">
+              <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+              <svg class="icon-pause" viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18"></rect><rect x="14" y="3" width="5" height="18"></rect></svg>
+            </button>
+            <div class="ap-track"><div class="ap-fill"></div></div>
+            <span class="ap-time">2:58</span>
+            <audio preload="metadata"><source src="assets/audio/sample-2.mp3" type="audio/mpeg"></audio>
+          </div>
+        </div>
+        <div class="score-thumb">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          <span class="st-label">Score Preview</span>
+          <a href="#">View (PDF) →</a>
+        </div>
+      </div>
+
+      <div class="work-card v2" data-categories="jazz piano band">
+        <div class="wc-main">
+          <div class="work-card-top">
+            <h3>Can't Help Falling in Love</h3>
+            <div class="tag-row">
+              <span class="tag">Jazz Trio</span>
+              <span class="tag">Pop Jazz</span>
+              <span class="tag level">Intermediate</span>
+            </div>
+          </div>
+          <p class="context">Reharmonized and arranged for a wedding event.</p>
+          <div class="instrumentation">Piano – Bass – Drums</div>
+          <div class="audio-player">
+            <button class="ap-btn" aria-label="Play/pause">
+              <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+              <svg class="icon-pause" viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18"></rect><rect x="14" y="3" width="5" height="18"></rect></svg>
+            </button>
+            <div class="ap-track"><div class="ap-fill"></div></div>
+            <span class="ap-time">2:47</span>
+            <audio preload="metadata"><source src="assets/audio/sample-3.mp3" type="audio/mpeg"></audio>
+          </div>
+        </div>
+        <div class="score-thumb">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          <span class="st-label">Score Preview</span>
+          <a href="#">View (PDF) →</a>
+        </div>
+      </div>
+
+      <div class="work-card v2" data-categories="worship band">
+        <div class="wc-main">
+          <div class="work-card-top">
+            <h3>Before &amp; After: Worship Medley</h3>
+            <div class="tag-row">
+              <span class="tag">Worship Band</span>
+              <span class="tag">Contemporary</span>
+              <span class="tag level">Intermediate</span>
+            </div>
+          </div>
+          <p class="context">Original vs. my arrangement, side by side, for a worship band.</p>
+          <div class="instrumentation">Worship Band Setup</div>
+          <div class="audio-player">
+            <button class="ap-btn" aria-label="Play/pause">
+              <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+              <svg class="icon-pause" viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18"></rect><rect x="14" y="3" width="5" height="18"></rect></svg>
+            </button>
+            <div class="ap-track"><div class="ap-fill"></div></div>
+            <span class="ap-time">3:12</span>
+            <audio preload="metadata"><source src="assets/audio/sample-4.mp3" type="audio/mpeg"></audio>
+          </div>
+        </div>
+        <div class="score-thumb">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          <span class="st-label">Score Preview</span>
+          <a href="#">View (PDF) →</a>
+        </div>
+      </div>
+
+      <div class="work-card v2" data-categories="orchestra">
+        <div class="wc-main">
+          <div class="work-card-top">
+            <h3>A Thousand Years</h3>
+            <div class="tag-row">
+              <span class="tag">Orchestra</span>
+              <span class="tag">Strings</span>
+              <span class="tag level">Advanced</span>
+            </div>
+          </div>
+          <p class="context">Arranged for small chamber orchestra.</p>
+          <div class="instrumentation">1.1.1.1 – 2.1.0.0 – Strings</div>
+          <div class="audio-player">
+            <button class="ap-btn" aria-label="Play/pause">
+              <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+              <svg class="icon-pause" viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18"></rect><rect x="14" y="3" width="5" height="18"></rect></svg>
+            </button>
+            <div class="ap-track"><div class="ap-fill"></div></div>
+            <span class="ap-time">4:05</span>
+            <audio preload="metadata"><source src="assets/audio/sample-7.mp3" type="audio/mpeg"></audio>
+          </div>
+        </div>
+        <div class="score-thumb">
+          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          <span class="st-label">Score Preview</span>
+          <a href="#">View (PDF) →</a>
+        </div>
+      </div>
+
+      <div class="work-card" data-categories="piano">
+        <div class="work-card-top">
+          <h3>Original composition title</h3>
+          <span class="tag">Piano Solo</span>
+        </div>
+        <p class="context">Short description of the piece, its purpose, and where it was performed or released.</p>
+        <div class="instrumentation">Solo Piano</div>
+        <div class="audio-player">
+          <button class="ap-btn" aria-label="Play/pause">
+            <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18"></rect><rect x="14" y="3" width="5" height="18"></rect></svg>
+          </button>
+          <div class="ap-track"><div class="ap-fill"></div></div>
+          <span class="ap-time">2:20</span>
+          <audio preload="metadata"><source src="assets/audio/sample-5.mp3" type="audio/mpeg"></audio>
+        </div>
+      </div>
+
+      <div class="work-card" data-categories="film">
+        <div class="work-card-top">
+          <h3>Session credit title</h3>
+          <span class="tag">Keys / Piano</span>
+        </div>
+        <p class="context">Role played on the recording or live performance, and who it was for.</p>
+        <div class="instrumentation">Piano / Keys</div>
+        <div class="audio-player">
+          <button class="ap-btn" aria-label="Play/pause">
+            <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"></polygon></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24"><rect x="5" y="3" width="5" height="18"></rect><rect x="14" y="3" width="5" height="18"></rect></svg>
+          </button>
+          <div class="ap-track"><div class="ap-fill"></div></div>
+          <span class="ap-time">1:58</span>
+          <audio preload="metadata"><source src="assets/audio/sample-6.mp3" type="audio/mpeg"></audio>
+        </div>
+      </div>
+
+      <div class="work-card" data-categories="piano">
+        <div class="work-card-top">
+          <h3>Teaching or conducting engagement</h3>
+          <span class="tag">Education</span>
+        </div>
+        <p class="context">Brief context — students taught, ensemble conducted, or curriculum developed.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 Jia Wei Lee</span>
+    <a href="contact.html">Get in touch →</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
